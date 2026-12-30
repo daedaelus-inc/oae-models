@@ -1,0 +1,13 @@
+INDEPENDENT LANES
+   1 lane(s), up to 2 slices lost:     22 states,     12 endings; agreement holds; projection holds
+   2 lane(s), up to 2 slices lost:    244 states,    144 endings; agreement holds; projection holds
+   3 lane(s), up to 2 slices lost:  1,728 states,    728 endings; agreement holds; projection holds
+   3 lane(s), up to 3 slices lost:  2,728 states,  1,728 endings; agreement holds; projection holds
+   4 lane(s), up to 2 slices lost:  6,332 states,  2,736 endings; agreement holds; projection holds
+   4 lane(s), up to 4 slices lost: 30,736 states, 20,736 endings; agreement holds; projection holds
+
+LANES THAT SHARE SOMETHING
+   one answer for the whole frame, 1 slice lost: BROKEN: {'Alice committed something Bob never received': 2}
+   the second depends on the first, applied on arrival, 1 slice lost: BROKEN: {'Bob applied a transaction before the one it depends on': 1}
+   the second depends on the first, applied in order, 2 slices lost: holds
+   a chain of three, applied in order, 3 slices lost: holds

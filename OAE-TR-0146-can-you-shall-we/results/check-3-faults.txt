@@ -1,0 +1,10 @@
+python3 check.py 3, the three-fault case only (Python 3.13, Linux, 30 December 2026)
+
+Up to 3 fault(s) on the link; Charlie may come 4 time(s)
+   5,799,818 states, 36,578,675 steps (268 s)
+   agreement    holds
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: NO: Charlie cannot reconcile the two reports, and stops (144)

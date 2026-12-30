@@ -1,0 +1,58 @@
+THE PROTOCOL. Two transactions. Charlie may step in at any moment.
+
+Up to 0 fault(s) on the link; Charlie may come 1 time(s)
+   538 states, 904 steps (0 s)
+   agreement    holds
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: holds
+
+Up to 1 fault(s) on the link; Charlie may come 2 time(s)
+   35,745 states, 122,958 steps (0 s)
+   agreement    holds
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: holds
+
+Up to 2 fault(s) on the link; Charlie may come 3 time(s)
+   554,242 states, 2,690,263 steps (9 s)
+   agreement    holds
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: holds
+
+
+WITH SOMETHING REMOVED. These should fail, and do.
+
+Charlie only asks: no new name, no freeze. No faults at all
+   2,414 states, 3,126 steps (0 s)
+   agreement    BROKEN (3)
+   validity     BROKEN (3)
+   permanence   holds
+   isolation    BROKEN (2)
+   no endless run holds
+   every run ends finished: NO: Charlie cannot reconcile the two reports, and stops (558), stopped, not finished (13)
+
+Charlie undoes a commit that Alice has decided. 1 fault
+   33,373 states, 112,295 steps (0 s)
+   agreement    BROKEN (424)
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: holds
+
+Message codes that are one flipped bit apart. 1 fault
+   34,979 states, 120,752 steps (0 s)
+   agreement    BROKEN (102)
+   validity     holds
+   permanence   holds
+   isolation    holds
+   no endless run holds
+   every run ends finished: holds
